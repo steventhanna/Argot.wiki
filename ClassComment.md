@@ -1,85 +1,85 @@
 # ClassComment
 **7/24/16 -- ** *Steven T Hanna*
 
- ### Description 
+### Description 
  A general class class that stores all attributes about a class. Also can transform a class into markdown 
 
 ## Variables 
 
- ### className
+### className
 
- #### Description 
+#### Description 
  The name of the class 
 
- ### description
+### description
 
- #### Description 
+#### Description 
  The description of the class 
 
- ### author
+### author
 
- #### Description 
+#### Description 
  The author of the class 
 
- ### date
+### date
 
- #### Description 
+#### Description 
  The date of the class 
 
- ### see
+### see
 
- #### Description 
+#### Description 
  External documentation for the class 
 
- ### notes
+### notes
 
- #### Description 
+#### Description 
  Notes of the class 
 
- ### parents
+### parents
 
- #### Description 
+#### Description 
  The parent files for a specific class 
 
- ### children
+### children
 
- #### Description 
+#### Description 
  The child files for a specific class 
 
- ### raw
+### raw
 
- #### Description 
+#### Description 
  The raw comment values passed in from the constructor 
 
 ## Functions 
 ### ClassComment
 
- #### Description 
+#### Description 
  The constructor for the ClassComment class 
 
 
- #### Parameters 
+#### Parameters 
  
 - ArrayList<String> - the cleaned comment content 
 
 ### extract
 
- #### Description 
+#### Description 
  Extracts the individual tags from the cleaned comments from the constructor 
 
 
- #### Notes 
+#### Notes 
 
 - Big ass switch statement here 
 ### generateMarkdown
 
- #### Description 
+#### Description 
  Generates markdown for a class 
 
 
- #### Returns 
+#### Returns 
 **String - the class in markdown** 
 
- #### Notes 
+#### Notes 
 
 - Might have to switch to a different data-structure as a String might not be large enough 

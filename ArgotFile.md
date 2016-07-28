@@ -1,83 +1,83 @@
 # ArgotFile
 **7/16/16 -- ** *Steven T Hanna*
 
- ### Description 
+### Description 
  A general wrapper class for file operations. 
 
 ## Variables 
 
- ### path
+### path
 
- #### Description 
+#### Description 
  The path of the specific file 
 
- ### file
+### file
 
- #### Description 
+#### Description 
  The file representation of the input 
 
- ### filename
+### filename
 
- #### Description 
+#### Description 
  The filename of the specific file 
 
- ### extension
+### extension
 
- #### Description 
+#### Description 
  The extension of the file 
 
- ### contents
+### contents
 
- #### Description 
+#### Description 
  The contents of the file 
 
- ### markdown
+### markdown
 
- #### Description 
+#### Description 
  the raw Markdown representation of the file 
 
 ## Functions 
 ### ArgotFile
 
- #### Description 
+#### Description 
  Constructor for ArgotFile 
 
 
- #### Parameters 
+#### Parameters 
  
 - String path - the path of the given file 
 
 ### extractContents
 
- #### Description 
+#### Description 
  Extracts the contents from the given filename. This is where the actual file is read 
 
 ### getContents
 
- #### Description 
+#### Description 
  Getter method for the raw contents of the file 
 
 
- #### Returns 
+#### Returns 
 **ArrayList<String> - the raw content of the file** 
 ### delegateLanguages
 
- #### Description 
+#### Description 
  Determines through a switch statement the type of commenting language used in the langauge.  From there, the appropriate worker can be started 
 
 
- #### Returns 
+#### Returns 
 **ArrayList<String> - the Markdown representation of the class** 
 ### getFilename
 
- #### Description 
+#### Description 
  Returns the filename of the current ArgotFile 
 
 
- #### Returns 
+#### Returns 
 **String filename - the filename of the current ArgotFile** 
 ### getMarkdown
 
- #### Description 
+#### Description 
  Returns the rendered markdown 
 

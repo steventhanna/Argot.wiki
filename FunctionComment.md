@@ -1,95 +1,95 @@
 # FunctionComment
 **7/24/16 -- ** *Steven T Hanna*
 
- ### Description 
+### Description 
  A general function class that stores all attributes about a function. Also can transform a function into markdown 
 
 ## Variables 
 
- ### name
+### name
 
- #### Description 
+#### Description 
  The name of the function 
 
- ### description
+### description
 
- #### Description 
+#### Description 
  The description of the function 
 
- ### author
+### author
 
- #### Description 
+#### Description 
  The author of the function 
 
- ### date
+### date
 
- #### Description 
+#### Description 
  The date of the function 
 
- ### params
+### params
 
- #### Description 
+#### Description 
  The params of the function 
 
- ### returnElement
+### returnElement
 
- #### Description 
+#### Description 
  What the function returns 
 
- ### exceptions
+### exceptions
 
- #### Description 
+#### Description 
  The exceptions of the function 
 
- ### thrown
+### thrown
 
- #### Description 
+#### Description 
  What the function throws 
 
- ### see
+### see
 
- #### Description 
+#### Description 
  External documentation for the function 
 
- ### notes
+### notes
 
- #### Description 
+#### Description 
  Notes of the function 
 
- ### raw
+### raw
 
- #### Description 
+#### Description 
  The raw comment values passed in from the constructor 
 
 ## Functions 
 ### FunctionComment
 
- #### Description 
+#### Description 
  The constructor for the FunctionComment class 
 
 
- #### Parameters 
+#### Parameters 
  
 - ArrayList<String> - the cleaned comment content 
 
 ### extract
 
- #### Description 
+#### Description 
  Extracts the individual tags from the cleaned comments from the constructor 
 
 
- #### Notes 
+#### Notes 
 
 - Big ass switch statement here 
 ### generateMarkdown
 
- #### Description 
+#### Description 
  Generates markdown for a function 
 
 
- #### Returns 
+#### Returns 
 **String - the function in markdown** 
 
- #### Notes 
+#### Notes 
 
 - Might have to switch to a different data-structure as a String might not be large enough 

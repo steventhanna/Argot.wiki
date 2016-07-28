@@ -1,65 +1,65 @@
 # VariableComment
 **7/24/16 -- ** *Steven T Hanna*
 
- ### Description 
+### Description 
  A general variable class that stores all attributes about a variable. Also can transform a variable into markdown 
 
 ## Variables 
 
- ### name
+### name
 
- #### Description 
+#### Description 
  The name of the variable 
 
- ### description
+### description
 
- #### Description 
+#### Description 
  The description of the variable 
 
- ### see
+### see
 
- #### Description 
+#### Description 
  External documentation for the variable 
 
- ### notes
+### notes
 
- #### Description 
+#### Description 
  Notes of the variable 
 
- ### raw
+### raw
 
- #### Description 
+#### Description 
  The raw comment values passed in from the constructor 
 
 ## Functions 
 ### VariableComment
 
- #### Description 
+#### Description 
  The constructor for the VariableComment class 
 
 
- #### Parameters 
+#### Parameters 
  
 - ArrayList<String> - the cleaned comment content 
 
 ### extract
 
- #### Description 
+#### Description 
  Extracts the individual tags from the cleaned comments from the constructor 
 
 
- #### Notes 
+#### Notes 
 
 - Big ass switch statement here 
 ### generateMarkdown
 
- #### Description 
+#### Description 
  Generates markdown for a variable 
 
 
- #### Returns 
+#### Returns 
 **String - the variable in markdown** 
 
- #### Notes 
+#### Notes 
 
 - Might have to switch to a different data-structure as a String might not be large enough 

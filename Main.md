@@ -1,32 +1,32 @@
 # Main
 **7/26/16 -- ** *Steven Hanna*
 
- ### Description 
+### Description 
  The main class that houses the CLI, implements threading and other workers to manage all of the File IO logic and whatnot. 
 
 ## Variables 
 
- ### docSrc
+### docSrc
 
- #### Description 
+#### Description 
  The src file / dir to be parsed 
 
- ### docDest
+### docDest
 
- #### Description 
+#### Description 
  The destination to place the parsed input files. 
 
- ### recursive
+### recursive
 
- #### Description 
+#### Description 
  Flag to recursively walk the filetree. 
 
- #### Notes 
+#### Notes 
 
 - Defaults to false 
 
- ### logLevel
+### logLevel
 
- #### Description 
+#### Description 
  Sets the systmem wide log level. Other options include verbose, and quiet. 
 

@@ -1,35 +1,35 @@
 # Language
 **7/25/16 -- ** *Steven T Hanna*
 
- ### Description 
+### Description 
  An interface to make sure that future commenting languages all follow the same format. 
 
 ## Functions 
 ### delegateComments
 
- #### Description 
+#### Description 
  Based on the type of the comment, build the associated object. 
 
 ### extractComments
 
- #### Description 
+#### Description 
  Extract the comment strings from the raw content. For now, the extracted comments both get added to individual comment objects as well as the raw ArrayList 
 
 
- #### Parameters 
+#### Parameters 
  
 - ArrayList<String> - the contents of the file 
 
 ### getRawComments
 
- #### Description 
+#### Description 
  Getter for the rawComment ArrayList 
 
 
- #### Returns 
+#### Returns 
 **ArrayList<String> - the comments to return** 
 ### renderMarkdown
 
- #### Description 
+#### Description 
  Renders the markdown for the language 
 
