@@ -1,5 +1,5 @@
 # ArgotFile
-**7/16/16 -- ** *Steven T Hanna*
+**7/16/16 --** *Steven T Hanna*
 
 ### Description 
  A general wrapper class for file operations. 

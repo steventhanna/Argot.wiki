@@ -1,5 +1,5 @@
 # ClassComment
-**7/24/16 -- ** *Steven T Hanna*
+**7/24/16 --** *Steven T Hanna*
 
 ### Description 
  A general class class that stores all attributes about a class. Also can transform a class into markdown 

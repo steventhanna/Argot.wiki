@@ -1,5 +1,5 @@
 # VariableComment
-**7/24/16 -- ** *Steven T Hanna*
+**7/24/16 --** *Steven T Hanna*
 
 ### Description 
  A general variable class that stores all attributes about a variable. Also can transform a variable into markdown 

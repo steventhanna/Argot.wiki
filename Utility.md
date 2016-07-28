@@ -1,5 +1,5 @@
 # Utility
-**7/24/16 -- ** *Steven T Hanna*
+**7/24/16 --** *Steven T Hanna*
 
 ### Description 
  Some helpful utilites to be used system wide 

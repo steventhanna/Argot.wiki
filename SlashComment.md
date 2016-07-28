@@ -1,5 +1,5 @@
 # SlashComment
-**7/24/16 -- ** *Steven T Hanna*
+**7/24/16 --** *Steven T Hanna*
 
 ### Description 
  A container class to hold comment information for an entire file. All of the language specific commenting has been stripped 

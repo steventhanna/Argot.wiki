@@ -1,5 +1,5 @@
 # Language
-**7/25/16 -- ** *Steven T Hanna*
+**7/25/16 --** *Steven T Hanna*
 
 ### Description 
  An interface to make sure that future commenting languages all follow the same format. 

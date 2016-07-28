@@ -1,5 +1,5 @@
 # FunctionComment
-**7/24/16 -- ** *Steven T Hanna*
+**7/24/16 --** *Steven T Hanna*
 
 ### Description 
  A general function class that stores all attributes about a function. Also can transform a function into markdown 

@@ -1,5 +1,5 @@
 # Main
-**7/26/16 -- ** *Steven Hanna*
+**7/26/16 --** *Steven Hanna*
 
 ### Description 
  The main class that houses the CLI, implements threading and other workers to manage all of the File IO logic and whatnot. 

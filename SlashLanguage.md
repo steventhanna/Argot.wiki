@@ -1,5 +1,5 @@
 # SlashLanguage
-**7/24/16 -- ** *Steven T Hanna*
+**7/24/16 --** *Steven T Hanna*
 
 ### Description 
  The specific worker class for Slash based commenting langauges. Basic extraction from the source file is done here, while stripping, whitespace removal, and type identification is done in SlashComment. The rendered markdown is gathered here however. 

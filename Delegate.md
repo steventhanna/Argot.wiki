@@ -1,5 +1,5 @@
 # Delegate
-**7/27/16 -- ** *Steven Hanna*
+**7/27/16 --** *Steven Hanna*
 
 ### Description 
  Takes a SRC, a DEST, and a Log Level, and completes all of the Argot operations here. 
