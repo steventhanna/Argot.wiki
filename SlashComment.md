@@ -44,7 +44,7 @@
 
 
 #### Returns 
-**String - returns the type of the comment** 
+*String - returns the type of the comment* 
 ### getCleanedComments
 
 #### Description 
@@ -52,7 +52,7 @@
 
 
 #### Returns 
-**Arraylist<String> - the cleaned comments** 
+*Arraylist<String> - the cleaned comments* 
 ### clean
 
 #### Description 
@@ -70,7 +70,7 @@
 
 
 #### Returns 
-**String - cleanded string** 
+*String - cleanded string* 
 ### strip
 
 #### Description 
@@ -83,4 +83,4 @@
 
 
 #### Returns 
-**String - The cleaned string** 
+*String - The cleaned string* 

@@ -69,7 +69,7 @@
 
 
 #### Returns 
-**ArrayList<String> - the comments to return** 
+*ArrayList<String> - the comments to return* 
 ### renderMarkdown
 
 #### Description 
@@ -82,4 +82,4 @@
 
 
 #### Returns 
-**ArrayList<String> - returns the rendered markdown** 
+*ArrayList<String> - returns the rendered markdown* 

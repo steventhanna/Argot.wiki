@@ -81,6 +81,7 @@
 #### Notes 
 
 - Big ass switch statement here 
+
 ### generateMarkdown
 
 #### Description 
@@ -88,8 +89,9 @@
 
 
 #### Returns 
-**String - the function in markdown** 
+*String - the function in markdown* 
 
 #### Notes 
 
 - Might have to switch to a different data-structure as a String might not be large enough 
+

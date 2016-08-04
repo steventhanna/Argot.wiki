@@ -59,7 +59,7 @@
 
 
 #### Returns 
-**ArrayList<String> - the raw content of the file** 
+*ArrayList<String> - the raw content of the file* 
 ### delegateLanguages
 
 #### Description 
@@ -67,7 +67,7 @@
 
 
 #### Returns 
-**ArrayList<String> - the Markdown representation of the class** 
+*ArrayList<String> - the Markdown representation of the class* 
 ### getFilename
 
 #### Description 
@@ -75,11 +75,12 @@
 
 
 #### Returns 
-**String filename - the filename of the current ArgotFile sans extension** 
+*String filename - the filename of the current ArgotFile sans extension* 
 
 #### Notes 
 
 - Returns the filename without the extension 
+
 ### getMarkdown
 
 #### Description 

@@ -27,7 +27,7 @@
 
 
 #### Returns 
-**ArrayList<String> - the comments to return** 
+*ArrayList<String> - the comments to return* 
 ### renderMarkdown
 
 #### Description 

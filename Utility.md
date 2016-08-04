@@ -21,4 +21,4 @@
 
 
 #### Returns 
-**String - cleanded string** 
+*String - cleanded string* 
