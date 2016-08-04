@@ -71,11 +71,15 @@
 ### getFilename
 
 #### Description 
- Returns the filename of the current ArgotFile 
+ Returns the filename of the current ArgotFile. 
 
 
 #### Returns 
-**String filename - the filename of the current ArgotFile** 
+**String filename - the filename of the current ArgotFile sans extension** 
+
+#### Notes 
+
+- Returns the filename without the extension 
 ### getMarkdown
 
 #### Description 
