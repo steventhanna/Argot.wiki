@@ -65,9 +65,6 @@
 #### Description 
  Determines through a switch statement the type of commenting language used in the langauge.  From there, the appropriate worker can be started 
 
-
-#### Returns 
-*ArrayList<String> - the Markdown representation of the class* 
 ### getFilename
 
 #### Description 
