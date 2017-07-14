@@ -1,5 +1,5 @@
 # Delegate
-**7/27/16 --** *Steven Hanna*
+**7/13/17 --** *Steven Hanna*
 
 ### Description 
  Takes a SRC, a DEST, and a Log Level, and completes all of the Argot operations here. 
@@ -66,14 +66,16 @@
  
 - File file - the file to recursively check 
 
-### writeToFile
+### getFilename
 
 #### Description 
- Writes contents to a file 
+ Extract the filename from the path, without the extension 
 
 
 #### Parameters 
  
-- File dest - the destination file to write to 
-- ArrayList<String> contents - the contents to be written to the file 
+- String path - the path to extract the filename from 
 
+
+#### Returns 
+*String - the filename without the extension* 

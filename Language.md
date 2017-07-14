@@ -31,6 +31,8 @@
 #### Description 
  Object representation of all the class comments.  Used as a staging before Markdown creation. 
 
+### endpoints
+
 ### renderedMarkdown
 
 #### Description 
